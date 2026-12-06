@@ -1,11 +1,6 @@
 ---
 
 # 🍕 **Pizza Sales SQL Analysis Project | Business Insights Using Pure SQL**
-
-![Project Badge](https://img.shields.io/badge/Pizza%20Sales-SQL%20Analysis-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Project-Completed-brightgreen?style=for-the-badge)
-![Type](https://img.shields.io/badge/Type-Hands--on%20SQL-blueviolet?style=for-the-badge)
-
 ---
 
 ## 1. 🚀 **Project Introduction**
